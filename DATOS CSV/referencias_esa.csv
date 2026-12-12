@@ -1,0 +1,6 @@
+fecha_dato,fuente,objetos_rastreados,satelites_activos,nota,url
+2022-04,ESA Space Environment Report 2022,30000,,"mas de 30 000 objetos rastreados",https://www.esa.int/Space_Safety/Space_Debris/ESA_s_Space_Environment_Report_2022
+2024-07,ESA Space Environment Report 2024,35000,9100,"unos 35 000 rastreados; 9 100 cargas utiles activas; 26 000 fragmentos > 10 cm",https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2024
+2024-12,ESA Space Environment Report 2025 (datos hasta fin de 2024),40000,11000,"unos 40 000 rastreados; unos 11 000 activos; >3 000 objetos agregados por fragmentaciones en 2024",https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025
+2025-05,ESA DISCOSweb Space Environment Statistics,41670,11600,"objetos en catalogo de redes de vigilancia; satelites aun funcionando",https://sdup.esoc.esa.int/discosweb/statistics/
+2026-11-17,ESA DISCOSweb Space Environment Statistics,47540,15700,"objetos en catalogo; satelites aun funcionando; >660 fragmentaciones historicas; >17 600 t en orbita",https://sdup.esoc.esa.int/discosweb/statistics/embed/bythenumbers

@@ -1,0 +1,34 @@
+{
+  "chart": {
+    "title": "Tracked objects in low Earth orbit, by type",
+    "note": "Low Earth orbit is defined by a point of closest approach to Earth below 2,000 kilometers. Debris are assigned to the launch date of the original object from which they were separated.",
+    "citation": "United States Space Force (2026)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/low-earth-orbits-objects?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "Debris",
+      "Payloads",
+      "Rocket bodies"
+    ]
+  },
+  "columns": {
+    "Number of tracked objects in lower Earth orbit": {
+      "titleShort": "Number of tracked objects in lower Earth orbit",
+      "titleLong": "Number of tracked objects in lower Earth orbit",
+      "descriptionShort": "Objects are subtracted from the time series after they have reentered the Earth's atmosphere. Not all objects are tracked: in 2021, the European Space Agency estimated there were more than 130 million space debris objects larger than 1 millimeter.",
+      "descriptionKey": "- Low Earth orbit is defined by a point of closest approach to Earth below 2,000 kilometers.\n- Debris are assigned to the launch date of the original object from which they were separated.",
+      "shortUnit": "",
+      "unit": "objects",
+      "timespan": "1958-2025",
+      "type": "Integer",
+      "owidVariableId": 1132632,
+      "shortName": "n_objects",
+      "lastUpdated": "2026-01-08",
+      "nextUpdate": "2027-01-08",
+      "citationShort": "United States Space Force (2026) – with major processing by Our World in Data",
+      "citationLong": "United States Space Force (2026) – with major processing by Our World in Data. “Number of tracked objects in lower Earth orbit” [dataset]. United States Space Force, “Number of objects in space” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1132632.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-12-12",
+  "activeFilters": {}
+}

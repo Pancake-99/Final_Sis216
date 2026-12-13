@@ -1,0 +1,7 @@
+objetivo,remocion_por_anio,objetos_retirados_2027_2100,total_evitados,total_evitados_por_retirado,n-fragmentos_evitados,n-fragmentos_evitados_por_retirado,frag-750-900_evitados,frag-750-900_evitados_por_retirado,choques-acum_evitados,choques-acum_evitados_por_retirado,choques-2070-2100_evitados,choques-2070-2100_evitados_por_retirado
+750-1000 km,20,1480,3495.0,2.361,2353.5,1.59,900.0,0.608,0.7,0.0,2.4,0.002
+750-1000 km,50,3700,10220.0,2.762,7685.0,2.077,2666.5,0.721,1.6,0.0,3.4,0.001
+750-1000 km,100,7400,9406.0,1.271,7057.5,0.954,3427.0,0.463,2.1,0.0,3.8,0.001
+capas mas llenas,20,1480,1519.5,1.027,1834.5,1.24,558.0,0.377,6.4,0.004,2.5,0.002
+capas mas llenas,50,3700,522.0,0.141,696.5,0.188,269.5,0.073,0.2,0.0,0.6,0.0
+capas mas llenas,100,7400,3282.5,0.444,3014.5,0.407,541.0,0.073,7.8,0.001,4.1,0.001

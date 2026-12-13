@@ -1,0 +1,17 @@
+objetivo,remocion_por_anio,variable,pendiente_media_por_anio,ic95_inf,ic95_sup,sigue_creciendo
+750-1000 km,0,frag-750-900,36.2,21.7,50.8,si
+750-1000 km,0,total,691.8,632.6,751.0,si
+750-1000 km,20,frag-750-900,22.4,4.8,40.0,si
+750-1000 km,20,total,620.1,575.5,664.7,si
+750-1000 km,50,frag-750-900,-11.1,-17.9,-4.3,no
+750-1000 km,50,total,498.5,466.2,530.8,si
+750-1000 km,100,frag-750-900,-17.8,-20.1,-15.5,no
+750-1000 km,100,total,592.6,544.4,640.9,si
+capas mas llenas,0,frag-750-900,40.3,19.4,61.2,si
+capas mas llenas,0,total,762.2,693.9,830.4,si
+capas mas llenas,20,frag-750-900,34.7,21.6,47.7,si
+capas mas llenas,20,total,732.5,674.4,790.5,si
+capas mas llenas,50,frag-750-900,44.7,29.6,59.9,si
+capas mas llenas,50,total,707.8,635.4,780.3,si
+capas mas llenas,100,frag-750-900,45.1,25.8,64.4,si
+capas mas llenas,100,total,708.0,640.8,775.2,si

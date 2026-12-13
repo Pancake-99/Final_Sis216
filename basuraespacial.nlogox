@@ -1547,6 +1547,155 @@ foreach range 37 [ c -> plotxy c objetos-capa c ]]]></update>
           <value value="50"></value>
           <value value="100"></value>
         </enumeratedValueSet>
+        <enumeratedValueSet variable="objetivo-remocion">
+          <value value="&quot;750-1000 km&quot;"></value>
+          <value value="&quot;capas mas llenas&quot;"></value>
+        </enumeratedValueSet>
+      </constants>
+    </experiment>
+    <experiment name="2-calibracion-cruzada" repetitions="5" sequentialRunOrder="true" runMetricsEveryStep="true">
+      <setup>setup</setup>
+      <go>go</go>
+      <metrics>
+        <metric>anio</metric>
+        <metric>total</metric>
+        <metric>total-real</metric>
+        <metric>n-satelites</metric>
+        <metric>n-cohetes</metric>
+        <metric>n-fragmentos</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="validacion?">
+          <value value="true"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escala">
+          <value value="10"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="frag-expl">
+          <value value="0.1"></value>
+          <value value="0.15"></value>
+          <value value="0.2"></value>
+          <value value="0.25"></value>
+          <value value="0.3"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="pasivacion">
+          <value value="0.3"></value>
+          <value value="0.44"></value>
+          <value value="0.6"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="frag-factor">
+          <value value="0.6"></value>
+          <value value="0.77"></value>
+          <value value="1"></value>
+        </enumeratedValueSet>
+      </constants>
+    </experiment>
+    <experiment name="5a-Sensibilidad de sigma" repetitions="10" sequentialRunOrder="true" runMetricsEveryStep="true">
+      <setup>setup</setup>
+      <go>go</go>
+      <metrics>
+        <metric>anio</metric>
+        <metric>total</metric>
+        <metric>n-fragmentos</metric>
+        <metric>choques-acum</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="validacion?">
+          <value value="false"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="anio-fin">
+          <value value="2100"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escala">
+          <value value="10"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escenario">
+          <value value="&quot;E1 regla 25 años 90%&quot;"></value>
+          <value value="&quot;E2 regla 5 años 90%&quot;"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="f-letal">
+          <value value="0.1"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="sigma">
+          <value value="5.0E-6"></value>
+          <value value="2.0E-5"></value>
+        </enumeratedValueSet>
+      </constants>
+    </experiment>
+    <experiment name="5b-sensibilidad-f-letal" repetitions="10" sequentialRunOrder="true" runMetricsEveryStep="true">
+      <setup>setup</setup>
+      <go>go</go>
+      <metrics>
+        <metric>anio</metric>
+        <metric>total</metric>
+        <metric>n-fragmentos</metric>
+        <metric>choques-acum</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="validacion?">
+          <value value="false"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="anio-fin">
+          <value value="2100"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escala">
+          <value value="10"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escenario">
+          <value value="&quot;E1 regla 25 años 90%&quot;"></value>
+          <value value="&quot;E2 regla 5 años 90%&quot;"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="sigma">
+          <value value="1.0E-5"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="f-letal">
+          <value value="0.05"></value>
+          <value value="0.2"></value>
+        </enumeratedValueSet>
+      </constants>
+    </experiment>
+    <experiment name="6-lanzamientos" repetitions="10" sequentialRunOrder="true" runMetricsEveryStep="true">
+      <setup>setup</setup>
+      <go>go</go>
+      <metrics>
+        <metric>anio</metric>
+        <metric>total</metric>
+        <metric>n-fragmentos</metric>
+        <metric>choques-acum</metric>
+        <metric>frag-750-900</metric>
+      </metrics>
+      <constants>
+        <enumeratedValueSet variable="validacion?">
+          <value value="false"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="anio-fin">
+          <value value="2100"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escala">
+          <value value="10"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="escenario">
+          <value value="&quot;Personalizado&quot;"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="cumplimiento">
+          <value value="0.9"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="plazo">
+          <value value="5"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="remocion">
+          <value value="0"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="lanz-cohete-futuro">
+          <value value="130"></value>
+        </enumeratedValueSet>
+        <enumeratedValueSet variable="lanz-sat-futuro">
+          <value value="2000"></value>
+          <value value="4000"></value>
+          <value value="6000"></value>
+          <value value="8000"></value>
+          <value value="10000"></value>
+        </enumeratedValueSet>
       </constants>
     </experiment>
   </experiments>

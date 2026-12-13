@@ -1,11 +1,11 @@
 # Experimento 4: Sensibilidad de sigma y f-letal
 # Pregunta: si sigma o f-letal estan mal, la regla de 5 anios (E2) le sigue ganando a la de 25 (E1)?
-# Uso (desde la carpeta del repo): python ANALISIS/analisis_sensibilidad.py
+# Uso: python Experimento4/analisis_sensibilidad.py
 # Entradas:
 #   RESULTADOS/basuraespacial 3-escenarios-table.csv                     -> base (sigma = 1e-5, f-letal = 0.1), 20 corridas
 #   RESULTADOS/opcionales/basuraespacial 5a-Sensibilidad de sigma-table.csv  -> sigma a la mitad y al doble, 10 corridas
 #   RESULTADOS/opcionales/basuraespacial 5b-sensibilidad-f-letal-table.csv  -> f-letal a la mitad y al doble, 10 corridas
-# Salidas en ANALISIS/resultados/: sensibilidad_resumen.csv, grafico_sensibilidad.png
+# Salidas en Experimento4/resultados/: sensibilidad_resumen.csv, grafico_sensibilidad.png
 
 import os
 import math
@@ -126,9 +126,9 @@ class AnalisisSensibilidad:
         else:
             print("\nATENCION: en algun caso la regla de 5 anios no gana. Revisar sensibilidad_resumen.csv.")
 
-
 if __name__ == "__main__":
-    analisis = AnalisisSensibilidad("ANALISIS/resultados")
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    analisis = AnalisisSensibilidad("Experimento4/resultados")
     analisis.cargar()
     tabla = analisis.comparar()
     analisis.graficar(tabla)

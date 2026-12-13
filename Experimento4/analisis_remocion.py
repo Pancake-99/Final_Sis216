@@ -1,8 +1,8 @@
 # Experimento 3: Remocion activa (0, 20, 50 y 100 objetos por anio)
 # Pregunta: cuanta limpieza hace falta?
-# Uso (desde la carpeta del repo): python ANALISIS/analisis_remocion.py
+# Uso: python Experimento4/analisis_remocion.py
 # Entrada: RESULTADOS/basuraespacial 4-remocion-table.csv  (BehaviorSpace, 20 corridas por nivel)
-# Salidas en ANALISIS/resultados/:
+# Salidas en Experimento4/resultados/:
 #   remocion_resumen_2100.csv   -> objetos y fragmentos en 2100 por nivel
 #   remocion_pendientes.csv     -> si la curva sigue creciendo en 2070-2100
 #   remocion_rendimiento.csv    -> cuanto se evita por cada objeto retirado
@@ -213,7 +213,10 @@ class AnalisisRemocion:
 
 
 if __name__ == "__main__":
-    analisis = AnalisisRemocion("RESULTADOS/basuraespacial 4-remocion-table.csv", "ANALISIS/resultados")
+    # Ir a la carpeta principal del proyecto, para que las rutas funcionen
+    # sin importar desde donde se ejecute el script
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    analisis = AnalisisRemocion("RESULTADOS/basuraespacial 4-remocion-table.csv", "Experimento4/resultados")
     analisis.cargar()
     resumen = analisis.resumen_2100()
     pendientes = analisis.pendientes()

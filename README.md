@@ -51,8 +51,8 @@ I = objetos grandes de la capa (los activos cuentan 0,01 porque esquivan el 99 %
 
 | Experimento | Varía | Corridas | Análisis |
 |---|---|---|---|
-| 1-validacion | Nada (1957–2026) | 20 | [carpeta] |
-| 2-calibracion-cruzada | frag-expl, pasivación, frag-factor | 45 x 5 | [carpeta] |
+| 1-validacion | Nada (1957–2026) | 20 | `Experimento1/` |
+| 2-calibracion-cruzada | frag-expl, pasivación, frag-factor | 45 x 5 | `Experimento1/` |
 | 3-escenarios | Política E0–E4 | 5 x 20 | `Experimento2/` |
 | 4-remocion | Remoción 0/20/50/100 y zona | 2 x 4 x 20 | `Experimento4/` |
 | 5a, 5b-sensibilidad | sigma y f-letal x0,5 y x2 | 10 | `Experimento4/` |
@@ -68,6 +68,7 @@ I = objetos grandes de la capa (los activos cuentan 0,01 porque esquivan el 99 %
 
 ## Resultados
 
+- Validación 1957–2026 (20 corridas): R² = 0,985, RMSE ≈ 1000 objetos, MAPE desde 1980 = 8,8 %. En 2011–2026, que no se usó para calibrar, MAPE = 3,3 %. Wilcoxon 2000–2026: p = 0,13 (sin diferencia significativa). Choques hasta 2026: 1,3 en promedio (real: 1).
 - Las políticas difieren significativamente (Kruskal-Wallis, p < 0,001).
 - E0: unos 414 000 objetos en 2100 y crecimiento acelerado (síndrome de Kessler).
 - Regla de 5 años frente a la actual: −30 % de objetos y −69 % de choques (Mann-Whitney, p < 0,001). Se mantiene con sigma y f-letal a la mitad o al doble (−68 % a −73 % de choques).
@@ -86,6 +87,8 @@ Requisitos: NetLogo 7.0.4 y Python 3.
 1. Abrir `basuraespacial.nlogox` (con `DATOS CSV/` en la misma carpeta). `validacion?` encendido corre 1957–2026; apagado corre el escenario elegido hasta 2100.
 2. Experimentos: Herramientas > BehaviorSpace > elegir > Ejecutar > Table output.
 3. Análisis:
+   - `python Experimento1/analisis_validacion.py`
+   - `python Experimento1/analisis_calibracion_cruzada.py`
    - `Experimento2/analisis_escenarios_con_resultados.ipynb`: ejecutar todas las celdas.
    - `python Experimento4/analisis_remocion.py`
    - `python Experimento4/analisis_sensibilidad.py`
@@ -106,6 +109,7 @@ El modelo es estocástico: nuevas corridas dan valores algo distintos, con las m
     basuraespacial.nlogox   modelo y experimentos de BehaviorSpace
     DATOS CSV/              datos de entrada y de validación
     RESULTADOS/             salidas de BehaviorSpace
+    Experimento1/           validación y calibración cruzada
     Experimento2/           escenarios y lanzamientos
     Experimento4/           remoción y sensibilidad
     CAPTURAS/               capturas del modelo

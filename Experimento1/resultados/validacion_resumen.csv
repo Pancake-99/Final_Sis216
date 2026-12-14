@@ -1,0 +1,17 @@
+,valor
+anios_dentro_banda_pct,57.1
+anios_dentro_banda,40 de 70
+anios_dentro_banda_desde_1980_pct,76.6
+wilcoxon_anios,27
+wilcoxon_residuo_mediano,58
+wilcoxon_estadistico,125.0
+wilcoxon_p,0.12860044836997986
+wilcoxon_conclusion,No hay diferencia significativa (p > 0.05)
+choques_2026_promedio,1.3
+choques_2026_desv,1.49
+choques_2026_min_max,0 - 6
+choques_reales,1
+total_2026_simulado,37534
+total_2026_desv,1524
+total_2026_real,35406
+error_2026_pct,6.0

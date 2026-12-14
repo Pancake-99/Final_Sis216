@@ -1,0 +1,13 @@
+periodo,variable,R2,RMSE_objetos,MAPE_pct_desde_1980,real_promedio
+1957-2026 (completo),total,0.985,1023,8.8,9467
+1957-2026 (completo),n-satelites,0.989,406,16.7,3058
+1957-2026 (completo),n-cohetes,0.994,56,3.0,1158
+1957-2026 (completo),n-fragmentos,0.935,1115,18.1,5248
+1957-2010 (entrenamiento),total,0.936,1028,11.7,5616
+1957-2010 (entrenamiento),n-satelites,0.871,437,23.7,1565
+1957-2010 (entrenamiento),n-cohetes,0.998,25,2.1,886
+1957-2010 (entrenamiento),n-fragmentos,0.729,1207,25.3,3165
+2011-2026 (validacion cruzada),total,0.971,1008,3.3,22468
+2011-2026 (validacion cruzada),n-satelites,0.997,274,3.1,8096
+2011-2026 (validacion cruzada),n-cohetes,0.494,107,4.9,2076
+2011-2026 (validacion cruzada),n-fragmentos,0.566,723,4.2,12278
